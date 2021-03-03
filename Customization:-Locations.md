@@ -144,4 +144,20 @@ The UUID/GUIDs can be seen in the **id** property of the JSON Files in the Menus
 Then your UUID/GUID is "49ca6e7a-38b6-4704-a0e3-58bd2a54f3fe". This UUID/GUID can be specified like this in your location file:
 
 ```js
+    "menus": [
+        "49ca6e7a-38b6-4704-a0e3-58bd2a54f3fe"
+    ]
 ```
+
+Because this is a list, you can specify more than one menu. For example:
+
+```js
+    "menus": [
+        "49ca6e7a-38b6-4704-a0e3-58bd2a54f3fe",
+        "774c71be-3333-4812-aa11-a6384312d285"
+    ]
+```
+
+# From an Example
+
+You can learn how to add new Locations by checking the JSON Files in the [Menus directory](https://github.com/justalemon/FoodShops/tree/master/FoodShops/FoodShops/Locations).
