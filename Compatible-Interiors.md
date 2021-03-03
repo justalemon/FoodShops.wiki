@@ -3,3 +3,4 @@
 * Chihuahua Hotdogs in Downtown Los Santos by [Bamboozled](https://www.gta5-mods.com/maps/mlo-legion-hotdog-stand)
 * Bean Machine in Pillbox Hill by [SLTH](https://www.gta5-mods.com/maps/mlo-bean-machine-fivem-sp)
 * Taco Farmer in Strawberry by [PablitoMamutoPaputo](https://www.gta5-mods.com/maps/taco-restaurant-mlo-add-on-fivem-pablitomamutopaputo)
+* Restaurant in Pillbox Hill by [PablitoMamutoPaputo](https://www.gta5-mods.com/maps/restaurant-mlo-add-on-fivem)
