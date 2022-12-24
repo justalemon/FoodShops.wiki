@@ -4,3 +4,7 @@
 * Bean Machine in Pillbox Hill by [SLTH](https://www.gta5-mods.com/maps/mlo-bean-machine-fivem-sp)
 * Taco Farmer in Strawberry by [PablitoMamutoPaputo](https://www.gta5-mods.com/maps/taco-restaurant-mlo-add-on-fivem-pablitomamutopaputo)
 * Restaurant in Pillbox Hill by [PablitoMamutoPaputo](https://www.gta5-mods.com/maps/restaurant-mlo-add-on-fivem)
+* Big O Fruit Juice in Great Chaparral and Grapeseed by [ItzNikosHD](https://www.gta5-mods.com/maps/big-o-fruit-juice-singleplayer-fivem) (since 1.2)
+* Cyber Bar in Mission Row by [Patoche](https://www.gta5-mods.com/maps/mlo-cyber-bar-fivem-sp) (since 1.2)
+* The Lost MC Bar in Paleto Bay by [cc-customs](https://www.gta5-mods.com/maps/mlo-lost-mc-bar-paleto-bay-add-on-sp-fivem-altv) (since 1.2)
+* The Hen House in Paleto Bay by [TheMorgan](https://www.gta5-mods.com/maps/mlo-the-henhouse-bar-nightclub-singleplayer-fivem) (since 1.2)
