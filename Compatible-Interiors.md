@@ -8,3 +8,4 @@
 * Cyber Bar in Mission Row by [Patoche](https://www.gta5-mods.com/maps/mlo-cyber-bar-fivem-sp) (since 1.2)
 * The Lost MC Bar in Paleto Bay by [cc-customs](https://www.gta5-mods.com/maps/mlo-lost-mc-bar-paleto-bay-add-on-sp-fivem-altv) (since 1.2)
 * The Hen House in Paleto Bay by [TheMorgan](https://www.gta5-mods.com/maps/mlo-the-henhouse-bar-nightclub-singleplayer-fivem) (since 1.2)
+* Irish Pub in East Vinewood by [cc-customs](https://www.gta5-mods.com/maps/mlo-irish-pub-fivem-altv-sp) (since 1.2)
